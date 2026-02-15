@@ -1,0 +1,11 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#f3f5f7"/>
+  <rect x="120" y="60" width="560" height="480" rx="24" fill="#ffffff" stroke="#d9dee3"/>
+  <path d="M260 330H470L520 360L585 360L600 410L535 435H265L225 400L225 355Z" fill="#3e3530"/>
+  <rect x="275" y="275" width="170" height="60" rx="10" fill="#4b4039"/>
+  <circle cx="318" cy="301" r="6" fill="#9da7b1"/>
+  <circle cx="348" cy="301" r="6" fill="#9da7b1"/>
+  <circle cx="378" cy="301" r="6" fill="#9da7b1"/>
+  <circle cx="408" cy="301" r="6" fill="#9da7b1"/>
+  <text x="400" y="500" text-anchor="middle" font-family="Arial, sans-serif" font-size="34" fill="#3b4650">TACTICAL BOOTS</text>
+</svg>
